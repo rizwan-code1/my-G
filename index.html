@@ -9,16 +9,16 @@
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
 
-    <link rel="stylesheet" href="style/my-G-stylesheet.css">
+    <link rel="stylesheet" href="my-G-stylesheet.css">
 </head>
 <body>
     <header style="margin-top: 25px; margin-left: 10px;">
     <nav class="navbar mt-4" style="margin-bottom: 100px;">
         <div class="container-fluid justify-content-start">
             <a class="navbar-brand" href="#">
-                <img src="images/my-g-logo.img" alt="my-G logo" width="75" height="44">
+                <img src="my-g-logo.img" alt="my-G logo" width="75" height="44">
             </a>
-            <button class="menu-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+            <button class="menu-btn me-2" type="button" data-bs-toggle="drawer" data-bs-target="#dr-menu" aria-controls="dl-menu">
 
                 <!-- <i class="bi bi-card-text"></i> -->
             <span class="menu-icon">
@@ -28,112 +28,132 @@
             </span>
 
             </button>
-            <div class="collapse" id="menu">
-                <ul class="list-group mt-2">
-
-                    <a class="menu-item" href="#">
-                        <li class="list-group-item">
-                            <img src="images/new-arrivals-my-g.avif" class="togle-img">
-                            New Arrival
-                        </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/Mobile-phone-my-g.avif" class="togle-img">
-                        Mobile Phones
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/tab-my-g.avif" class="togle-img">
-                        Tablets
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/lap-my-g.avif" class="togle-img">
-                        Laptop
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/SMART-TV my-g.avif" class="togle-img">
-                        TV
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/accessories-my-g.avif" class="togle-img">
-                        Accessories
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/HOME-AND-KITCHEN-my-g.avif" class="togle-img">
-                        Kitchen Appliances
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/REF-my-g.avif" class="togle-img">
-                        Refrigerators
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/home-appliances-my-g.avif" class="togle-img">
-                        Washing machines
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/AC-my-g.avif" class="togle-img">
-                        Air Conditioners
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/small-applai-my-g.avif" class="togle-img">
-                        Small Appliances
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/personal-care-(3)-my-g.avif" class="togle-img">
-                        Personal Care
-                    </li>
-                    </a>
-                    <a>
-                    <li class="list-group-item">
-                        <img src="images/Home automation-my-g.avif" class="togle-img">
-                        Home Automation
-                    </li>
-                    </a>
-                </ul>
+            <dialog class="drawer drawer-start drawer-instant" id="dr-menu" data-bs-scroll="true" data-bs-backdrop="false">
+            <div class="drawer-header">
+                <!-- <ul class="list-group mt-2"> -->
+                        <!-- <li class="list-group-item"> -->
+                <img id="dr-img-hdr" src="new-arrivals-my-g.avif" class="togle-img">
+                <h5 id="dr-head">New arrival</h5>
+                        <!-- </li> -->
+                    <!-- </a> -->
+                <button type="button" class="btn-close" data-bs-dismiss="drawer">
+                    <i class="bi bi-x-lg" style="font-size: 20px;"></i>
+                </button>
             </div>
+
+                    <div class="drawer-body">
+
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="Mobile-phone-my-g.avif" class="togle-img">
+                        Mobile Phones
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 46px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="tab-my-g.avif" class="togle-img">
+                        Tablets
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 128px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="lap-my-g.avif" class="togle-img">
+                        Laptop
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 128px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="SMART-TV my-g.avif" class="togle-img">
+                        TV
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 172px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="accessories-my-g.avif" class="togle-img">
+                        Accessories
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 80px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="HOME-AND-KITCHEN-my-g.avif" class="togle-img">
+                        Kitchen Appliances
+                        <i id="dr-icn" class="bi bi-chevron-right"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="REF-my-g.avif" class="togle-img">
+                        Refrigerators
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 63px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="home-appliances-my-g.avif" class="togle-img">
+                        Washing machines
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 2px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="AC-my-g.avif" class="togle-img">
+                        Air Conditioners
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 25px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="small-applai-my-g.avif" class="togle-img">
+                        Small Appliances
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 16px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="personal-care-(3)-my-g.avif" class="togle-img">
+                        Personal Care
+                        <i id="dr-icn" class="bi bi-chevron-right" style="margin-left: 50px;"></i>
+                    </li>
+                    </a>
+                    <a href="">
+                    <li class="list-group-item">
+                        <img id="dr-img" src="Home automation-my-g.avif" class="togle-img">
+                        Home Automation
+                        <i id="dr-icn" class="bi bi-chevron-right"></i>
+                    </li>
+                    </a>
+                    </div>
+                <!-- </ul> -->
+            </dialog>
         
             
             
             <form class="flex" role="search">
-                <div class="input-group-text bg-light" style="border: none;">
-                <i class="bi bi-search position-absolute top-50 start-20 borderless translate-middle-y ms-5 text-primary"></i> 
+                <!-- <div class="input-group-text bg-light" style="border: none;"> -->
+                
                 <input class="form-control ps-8 py-2 ms-3" type="search" placeholder="Search" aria-label="Search"/>
-            </div>
+                <i class="bi bi-search position-absolute top-50 start-20 borderless translate-middle-y ms-5 text-primary"></i> 
+            <!-- </div> -->
             </form>
         
     <div class="nav-btns">
         <a>
-        <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+        <button id="btn-icn" class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
             <i class="bi bi-bar-chart-fill"></i>
         </button>
         </a>
         <a>
-        <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+        <button id="btn-icn" class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
             <i class="bi bi-heart-fill"></i>
         </button>
         </a>
         <a> 
-        <button class="user-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#user">
+        <button id="btn-icn" class="user-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#user">
             <i class="bi bi-person-fill"></i>
         </button>
         </a>
@@ -154,41 +174,41 @@
     <div id="carousel-1-full" class="carousel-inner overflow-hidden">        
         
         <div class="carousel-item active" data-bs-interval="3000">
-            <img src="images/Laptop-web-nov1-crs-my-g.avif" class="d-block w-100" alt="....">
+            <img src="Laptop-web-nov1-crs-my-g.avif" class="d-block w-100" alt="....">
         </div>
 
         <div class="carousel-item">
-            <img src="images/X500-web-prebook-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="X500-web-prebook-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
         
         <div class="carousel-item">
-            <img src="images/ac-web-oct16-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="ac-web-oct16-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
         
         <div class="carousel-item">
-            <img src="images/smrtphn-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="smrtphn-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
         
         <div class="carousel-item">
-            <img src="images/Washing-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="Washing-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
         
         <div class="carousel-item">
-            <img src="images/apple-web-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="apple-web-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
         
         <div class="carousel-item">
-            <img src="images/ref-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="ref-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
         
         <div class="carousel-item">
-            <img src="images/Tablet-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
+            <img src="Tablet-web-nov1-crs-1-my-g.avif" class="d-block w-100" alt="....">
         </div>
         
     </div>
@@ -213,29 +233,38 @@
 <div id="carousel-2" class="carousel carousel-overlay slide  mb-6 carousel-2" data-bs-ends="loop" data-bs-autoplay="true" style="--bs-carousel-items: 2; --bs-carousel-items-peek: 15%; --bs-carousel-items-gap: 15px; margin-bottom: 50px;">
     <div class="carousel-inner">
 
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#carousel-3" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem; height: 20px; background-color: #087cf0; color: #dbeefd; margin-top: 125px;">
+        <span class="carousel-icon-prev" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+        </button>
         <div class="carousel-item active" data-bs-interval="2000">
-            <img src="images/macbook-nov17-web-crs-2-my-g.avif" class="d-block w-100" alt="....">
+            <img src="macbook-nov17-web-crs-2-my-g.avif" class="d-block w-100" alt="....">
         </div>
 
         <div class="carousel-item">
-            <img src="images/tv-web-nov4-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="tv-web-nov4-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item">
-            <img src="images/AC-web-nov3-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="AC-web-nov3-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item">
-            <img src="images/REF-main-web-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="REF-main-web-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item">
-            <img src="images/wash-fl-nov18-web-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="wash-fl-nov18-web-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item">
-            <img src="images/17-mob-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="17-mob-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
+
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#carousel-3" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem; height: 20px; background-color: #087cf0; color: #dbeefd; margin-top: 125px;">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
 </div>
 
@@ -246,40 +275,40 @@
 
 <div id="carousel-3" class="carousel carousel-overlay slide" data-bs-ends="loop" data-bs-autoplay="true" style="--bs-carousel-items: 2; --bs-carousel-items-peek: 15%; --bs-carousel-items-gap: 15px; margin-bottom: 100px;">
     <div class="carousel-inner ">
-        <div>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carousel-3" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem; background-color: #087cf0; color: #dbeefd;">
+        <!-- <div style="gap: 300px;"> -->
+      <button class="btn-icon btn-sm" type="button" data-bs-target="#carousel-3" data-bs-slide="prev" style="--bs-carousel-control-icon-width: 1rem; height: 20px; background-color: #087cf0; color: #dbeefd; margin-top: 125px;">
         <span class="carousel-icon-prev" aria-hidden="true"></span>
         <span class="visually-hidden">Previous</span>
       </button>
-      <button class="btn-icon btn-sm" type="button" data-bs-target="#carousel-3" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem; background-color: #087cf0; color: #dbeefd;">
-        <span class="carousel-icon-next" aria-hidden="true"></span>
-        <span class="visually-hidden">Next</span>
-      </button>
-    </div>
+    <!-- </div> -->
 
         <div class="carousel-item active" data-bs-interval="2000">
-            <img src="images/macbook-nov17-web-crs-2-my-g.avif" class="d-block w-100" alt="....">
+            <img src="macbook-nov17-web-crs-2-my-g.avif" class="d-block w-100" alt="....">
         </div>
 
         <div class="carousel-item" data-bs-interval="2000">
-            <img src="images/tv-web-nov4-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="tv-web-nov4-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item" data-bs-interval="2000">
-            <img src="images/AC-web-nov3-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="AC-web-nov3-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item" data-bs-interval="2000">
-            <img src="images/REF-main-web-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="REF-main-web-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item" data-bs-interval="2000">
-            <img src="images/wash-fl-nov18-web-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="wash-fl-nov18-web-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
 
         <div class="carousel-item">
-            <img src="images/17-mob-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
+            <img src="17-mob-nov18-crs-2-my-g.avif" class="d-block w-100" alt="...">
         </div>
+        <button class="btn-icon btn-sm" type="button" data-bs-target="#carousel-3" data-bs-slide="next" style="--bs-carousel-control-icon-width: 1rem; height: 20px; background-color: #087cf0; color: #dbeefd; margin-top: 125px;">
+        <span class="carousel-icon-next" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
     </div>
 </div>
 
@@ -302,7 +331,7 @@
           <div class="carousel-item active" id="card-1">
 
             <div class="card-border-flush">
-              <img src="images/-original-imahzaxexu5e4yg7.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="-original-imahzaxexu5e4yg7.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -333,7 +362,7 @@
 
           <div class="carousel-item" id="card-2">
             <div class="card-border-flush">
-              <img src="images/Tecno-Spark-50s-5G-Burgundy-Red-8GB-128GB-front-view.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Tecno-Spark-50s-5G-Burgundy-Red-8GB-128GB-front-view.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -366,7 +395,7 @@
 
           <div class="carousel-item" id="card-3">
             <div class="card-border-flush">
-              <img src="images/Tecno-spark-50s-5g-breeze-blue-8gb-128gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Tecno-spark-50s-5g-breeze-blue-8gb-128gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -399,7 +428,7 @@
 
           <div class="carousel-item" id="card-4">
             <div class="card-border-flush">
-              <img src="images/Tecno-Spark-50s-5G-Burgundy-Red-8GB-128GB-front-view.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Tecno-Spark-50s-5G-Burgundy-Red-8GB-128GB-front-view.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -432,7 +461,7 @@
 
           <div class="carousel-item" id="card-5">
             <div class="card-border-flush">
-              <img src="images/Tecno-spark-50s-5g-breeze-blue-8gb-128gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Tecno-spark-50s-5g-breeze-blue-8gb-128gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -465,7 +494,7 @@
 
           <div class="carousel-item" id="card-6">
             <div class="card-border-flush">
-              <img src="images/Oppo-find-x10-pro-max-5g-luna-white-12gb-512gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Oppo-find-x10-pro-max-5g-luna-white-12gb-512gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -498,7 +527,7 @@
 
           <div class="carousel-item" id="card-7">
             <div class="card-border-flush">
-              <img src="images/71ifsVVX0uL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="71ifsVVX0uL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -532,7 +561,7 @@
 
           <div class="carousel-item" id="card-8">
             <div class="card-border-flush">
-              <img src="images/71waA1XARgL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="71waA1XARgL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -566,7 +595,7 @@
 
           <div class="carousel-item" id="card-9">
             <div class="card-border-flush">
-              <img src="images/71C1MQY22yL._SL1500_-removebg-preview.pngc-crs-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="71C1MQY22yL._SL1500_-removebg-preview.pngc-crs-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -600,7 +629,7 @@
 
           <div class="carousel-item" id="card-10">
             <div class="card-border-flush">
-              <img src="images/Oppo-find-x10-pro-max-5g-titanium-grey-12gb-512gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Oppo-find-x10-pro-max-5g-titanium-grey-12gb-512gb-Front-Back-View.webp-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -634,7 +663,7 @@
 
           <div class="carousel-item" id="card-11">
             <div class="card-border-flush">
-              <img src="images/71ifsVVX0uL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="71ifsVVX0uL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -668,7 +697,7 @@
 
           <div class="carousel-item" id="card-12">
             <div class="card-border-flush">
-              <img src="images/71waA1XARgL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="71waA1XARgL._SL1500_-removebg-preview__1_.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -701,7 +730,7 @@
 
           <div class="carousel-item" id="card-13">
             <div class="card-border-flush">
-              <img src="images/71C1MQY22yL._SL1500_-removebg-preview.pngc-crs-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="71C1MQY22yL._SL1500_-removebg-preview.pngc-crs-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -734,7 +763,7 @@
 
           <div class="carousel-item" id="card-14">
             <div class="card-border-flush">
-              <img src="images/Samsung-galaxy-z-fold8-ultra-5g-violet-shadow-12gb-256gb-Front-Back-Fold-View.webp-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="Samsung-galaxy-z-fold8-ultra-5g-violet-shadow-12gb-256gb-Front-Back-Fold-View.webp-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -767,7 +796,7 @@
 
           <div class="carousel-item" id="card-15">
             <div class="card-border-flush">
-              <img src="images/in-galaxy-z-fold8-ultra-f976-599179-sm-f976bdgdins-553735731.png-removebg-preview__1__2mzm-si.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="in-galaxy-z-fold8-ultra-f976-599179-sm-f976bdgdins-553735731.png-removebg-preview__1__2mzm-si.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -800,7 +829,7 @@
 
           <div class="carousel-item" id="card-16">
             <div class="card-border-flush">
-              <img src="images/-original-imahr2gqwhppyfnv-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="-original-imahr2gqwhppyfnv-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -833,7 +862,7 @@
 
           <div class="carousel-item" id="card-17">
             <div class="card-border-flush">
-              <img src="images/TAWKBux7W6fn7L7O-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="TAWKBux7W6fn7L7O-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -866,7 +895,7 @@
 
           <div class="carousel-item" id="card-18">
             <div class="card-border-flush">
-              <img src="images/325138_0_9tezd_jug.jpg-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="325138_0_9tezd_jug.jpg-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -898,7 +927,7 @@
 
           <div class="carousel-item" id="card-19">
             <div class="card-border-flush">
-              <img src="images/-original-imahhyzhvrav62ff-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="-original-imahhyzhvrav62ff-removebg-preview.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -930,7 +959,7 @@
 
           <div class="carousel-item" id="card-20">
             <div class="card-border-flush">
-              <img src="images/note-15-pro-5g-25057rn09i-redmi-original-imahk4642guqh2bf-removebg-preview_r7sw-jl.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
+              <img src="note-15-pro-5g-25057rn09i-redmi-original-imahk4642guqh2bf-removebg-preview_r7sw-jl.png-crd-1-my-g.avif" class="card-img-top" alt="..." style="background-color: rgb(241, 241, 241);">
               <!-- <div class="card-header"> -->
               <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
@@ -967,10 +996,10 @@
       <section style="margin-bottom: 100px;">
         <div class="row ms-6">
             <div class="col-6">
-                <img src="images/Bldc-web-nov20-crs-5-my-g.avif" class="img-fluid rounded">
+                <img src="Bldc-web-nov20-crs-5-my-g.avif" class="img-fluid rounded">
             </div>
             <div class="col-6">
-                <img src="images/AC-web-nov20-crs-my-g.avif" class="img-fluid rounded">
+                <img src="AC-web-nov20-crs-my-g.avif" class="img-fluid rounded">
             </div>
         </div>
       </section>
@@ -978,7 +1007,7 @@
       <section style="margin-bottom: 50px;">
         <div class="row ms-6">
             <div class="col">
-              <img src="images/AC-Long-oct27-crs-6-my-g.avif" class="img-fluid rounded" alt="...">
+              <img src="AC-Long-oct27-crs-6-my-g.avif" class="img-fluid rounded" alt="...">
             </div>
         </div>
       </section>
@@ -987,7 +1016,7 @@
       <div class="row row-cols-5 g-3 ms-6 mb-6">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-21-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-21-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">40,250.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-40%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>66,900.00</del></h4>
@@ -1013,7 +1042,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-22-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-22-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">34,990.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-36%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>54,990.00</del></h4>
@@ -1040,7 +1069,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-23-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-23-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1067,7 +1096,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-24-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-24-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1094,7 +1123,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-25-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-25-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1123,7 +1152,7 @@
       <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-26-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-26-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1149,34 +1178,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-27-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/card-28-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-27-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1203,7 +1205,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-29-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-28-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1230,7 +1232,34 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/card-30-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="card-29-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="card-30-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1258,7 +1287,7 @@
       <section style="margin-bottom: 50px;">
         <div class="row ms-6">
             <div class="col">
-              <img src="images/Wash-Long-oct27.avif" class="img-fluid rounded" alt="...">
+              <img src="Wash-Long-oct27.avif" class="img-fluid rounded" alt="...">
             </div>
         </div>
       </section>
@@ -1268,7 +1297,7 @@
       <div class="row row-cols-5 g-3 ms-6 mb-6">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-1-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-1-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1294,34 +1323,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-2-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/wash-3-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-2-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1348,7 +1350,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-4-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-3-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1375,7 +1377,34 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-5-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-4-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="wash-5-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1404,7 +1433,7 @@
       <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-6-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-6-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1430,34 +1459,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-7-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/wash-8-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-7-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1484,7 +1486,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-9-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-8-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1511,7 +1513,34 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/wash-10-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="wash-9-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="wash-10-crd-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
                     <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
@@ -1540,7 +1569,7 @@
       <section style="margin-bottom: 50px;">
         <div class="row ms-6">
             <div class="col">
-              <img src="images/Smartphones-Long-oct27.avif" class="img-fluid rounded" alt="...">
+              <img src="Smartphones-Long-oct27.avif" class="img-fluid rounded" alt="...">
             </div>
         </div>
       </section>
@@ -1549,7 +1578,7 @@
       <div class="row row-cols-5 g-3 ms-6 mb-6">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1576,35 +1605,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/mobile-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1632,7 +1633,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1660,7 +1661,35 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="mobile-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1690,7 +1719,7 @@
       <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1717,35 +1746,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/mobile-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1773,7 +1774,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1801,73 +1802,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/mobile-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-      </div>
-
-
-
-      <section style="margin-bottom: 50px;">
-        <div class="row ms-6">
-            <div class="col">
-              <img src="images/Accessories-Long-oct27.avif" class="img-fluid rounded" alt="...">
-            </div>
-        </div>
-      </section>
-
-
-      <div class="row row-cols-5 g-3 ms-6 mb-6">
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -1895,204 +1830,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/accessories-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-      </div>
-
-
-
-      <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/accessories-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="mobile-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2122,7 +1860,7 @@
       <section style="margin-bottom: 50px;">
         <div class="row ms-6">
             <div class="col">
-              <img src="images/Laptops-Long-oct27.avif" class="img-fluid rounded" alt="...">
+              <img src="Accessories-Long-oct27.avif" class="img-fluid rounded" alt="...">
             </div>
         </div>
       </section>
@@ -2131,7 +1869,7 @@
       <div class="row row-cols-5 g-3 ms-6 mb-6">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2158,35 +1896,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/lap-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2214,7 +1924,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2242,7 +1952,35 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="accessories-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2272,7 +2010,7 @@
       <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2299,35 +2037,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/lap-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2355,7 +2065,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2383,7 +2093,326 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/lap-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="accessories-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="accessories-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+      </div>
+
+
+
+      <section style="margin-bottom: 50px;">
+        <div class="row ms-6">
+            <div class="col">
+              <img src="Laptops-Long-oct27.avif" class="img-fluid rounded" alt="...">
+            </div>
+        </div>
+      </section>
+
+
+      <div class="row row-cols-5 g-3 ms-6 mb-6">
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+      </div>
+
+
+
+      <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="lap-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span>
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2412,7 +2441,7 @@
       <section style="margin-bottom: 50px;">
         <div class="row ms-6">
             <div class="col">
-              <img src="images/KitchenLong-2.avif" class="img-fluid rounded" alt="...">
+              <img src="KitchenLong-2.avif" class="img-fluid rounded" alt="...">
             </div>
         </div>
       </section>
@@ -2421,7 +2450,7 @@
       <div class="row row-cols-5 g-3 ms-6 mb-6">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2448,35 +2477,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/kitchen-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2504,7 +2505,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2532,7 +2533,35 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="kitchen-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2562,7 +2591,7 @@
       <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2589,35 +2618,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/kitchen-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2645,7 +2646,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2673,7 +2674,35 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/kitchen-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="kitchen-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="kitchen-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2703,7 +2732,7 @@
       <section style="margin-bottom: 50px;">
         <div class="row ms-6">
             <div class="col">
-              <img src="images/Crockery-Long-oct27.avif" class="img-fluid rounded" alt="...">
+              <img src="Crockery-Long-oct27.avif" class="img-fluid rounded" alt="...">
             </div>
         </div>
       </section>
@@ -2712,7 +2741,7 @@
       <div class="row row-cols-5 g-3 ms-6 mb-6">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-1-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2739,35 +2768,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/crockery-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-2-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2795,7 +2796,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-3-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2823,7 +2824,35 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-4-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="crockery-crd-5-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2853,7 +2882,7 @@
       <div class="row row-cols-5 g-3 ms-6" style="margin-bottom: 100px;">
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-6-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2880,35 +2909,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
-                <div class="card-body">
-                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
-                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
-                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
-                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
-                    <p class="card-text fg-success">In-Stock</p>
-                    <span class="contains-inline">
-                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
-                    <a>
-                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
-                    <i class="bi bi-bar-chart-fill"></i>
-                    </button>
-                    </a>
-                    <a>
-                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
-                    <i class="bi bi-heart-fill"></i>
-                    </button>
-                    </a>
-                    </span>
-                </div>
-            </div>
-        </div>
-
-
-
-        <div class="col">
-            <div class="card-border-flush">
-                <img src="images/crockery-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-7-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2936,7 +2937,7 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-8-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
@@ -2964,7 +2965,35 @@
 
         <div class="col">
             <div class="card-border-flush">
-                <img src="images/crockery-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <img src="crockery-crd-9-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
+                <div class="card-body">
+                    <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
+                    <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
+                    <h4 class="card-title fg-3" style="font-size: 16px;">MRP: <del>59,000.00</del></h4>
+                    <p class="card-text">Nothing Phone 4a | 8GB | 128GB | Blue | A069</p>
+                    <p class="card-text fg-success">In-Stock</p>
+                    <span class="contains-inline">
+                    <a href="#" class="btn-solid" style="background-color: #087cf0; color: white; font-weight: 500;">Add to cart</a>
+                    <a>
+                    <button class="compare-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#compare">
+                    <i class="bi bi-bar-chart-fill"></i>
+                    </button>
+                    </a>
+                    <a>
+                    <button class="wish-list-btn me-2" type="button" data-bs-toggle="collapse" data-bs-target="#wish-list">
+                    <i class="bi bi-heart-fill"></i>
+                    </button>
+                    </a>
+                    </span>
+                </div>
+            </div>
+        </div>
+
+
+
+        <div class="col">
+            <div class="card-border-flush">
+                <img src="crockery-crd-10-my-g.avif" class="card-img rounded" alt="..." style="background-color: rgb(241, 241, 241);">
                 <div class="card-body">
                     <!-- <span class="card-text" style="background-color: rgb(75, 214, 158); width: 120px; text-align: center; border-radius: 5px; font-weight: 500;">2Fast Delivery</span> -->
                     <h2 class="card-title" style="color: #087cf0;">22,999.00<span style="font-size: 17px; background-color: #e4eef8; margin-left: 10px; border-radius: 5px;">-25%</span></h2>
